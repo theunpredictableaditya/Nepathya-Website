@@ -23,7 +23,7 @@ const Navbar = () => {
       </div>
       <ul className="pages">
         {navItemsList.map((item) => {
-          const isActive = pathname === item.path;
+          const isActive = pathname.pathname === item.path;
           return (
             <li key={item.path}>
               <Link
