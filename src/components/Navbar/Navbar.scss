@@ -54,26 +54,41 @@ nav:has(> .pages) {
     padding: 0;
 
     li {
+      flex-shrink: 0;
+    }
+
+    .nav-link {
+      position: relative;
+      display: block;
       padding: $spacing-2 $spacing-4;
       border-radius: $radius-sm;
-
       color: $text-primary;
       font-size: $text-sm;
       font-weight: $font-weight-semibold;
+      text-decoration: none;
       white-space: nowrap;
-      cursor: pointer;
+      transition: color $transition-fast;
 
-      transition: $transition-fast;
-
-      &:hover {
-        background: $primary-light;
+      &:hover, &.is-active {
         color: $primary-dark;
       }
 
-      &:first-child {
-        background: $primary-light;
-        color: $primary-dark;
+      &:focus-visible {
+        outline: 2px solid $primary;
+        outline-offset: $spacing-1;
       }
+    }
+
+    .active-indicator {
+      position: absolute;
+      inset: 0;
+      border-radius: $radius-sm;
+      background: $primary-light;
+      pointer-events: none;
+    }
+
+    .nav-label {
+      position: relative;
     }
   }
 
@@ -139,7 +154,7 @@ nav:has(> .pages) {
       height: $spacing-8;
     }
 
-    .pages li {
+    .pages .nav-link {
       padding: $spacing-2 $spacing-3;
       font-size: $text-xs;
     }
