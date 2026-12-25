@@ -1,0 +1,132 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+// ========================================
+// 1. BRAND COLORS
+// ========================================
+
+$primary: #5693F7;
+$primary-light: #E7EEFC;
+$primary-dark: #3478E5;
+
+$secondary: #F97316;
+$secondary-light: #FFEDD5;
+$secondary-dark: #EA580C;
+
+
+// ========================================
+// 2. NEUTRAL COLORS
+// ========================================
+
+$white: #FFFFFF;
+$black: #111827;
+
+$text-primary: #172033;
+$text-secondary: #64748B;
+$text-muted: #94A3B8;
+
+$background: #FFFFFF;
+$background-light: #F8FAFC;
+$surface: #FFFFFF;
+
+$border: #E2E8F0;
+$border-light: #F1F5F9;
+
+
+// ========================================
+// 3. TYPOGRAPHY
+// ========================================
+
+$font-primary: 'Plus Jakarta Sans', sans-serif;
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+
+// Font sizes
+$text-xs: 0.75rem;
+$text-sm: 0.875rem;
+$text-base: 1rem;
+$text-lg: 1.125rem;
+$text-xl: 1.25rem;
+$text-2xl: 1.5rem;
+$text-3xl: 1.875rem;
+$text-4xl: 2.25rem;
+$text-5xl: 3rem;
+$text-6xl: 3.75rem;
+
+
+// ========================================
+// 4. BORDER RADIUS
+// Sharp, minimal and professional
+// ========================================
+
+$radius-sm: 3px;
+$radius-md: 5px;
+$radius-lg: 8px;
+$radius-xl: 12px;
+$radius-full: 9999px;
+
+
+// ========================================
+// 5. SPACING
+// ========================================
+
+$spacing-1: 0.25rem;
+$spacing-2: 0.5rem;
+$spacing-3: 0.75rem;
+$spacing-4: 1rem;
+$spacing-5: 1.25rem;
+$spacing-6: 1.5rem;
+$spacing-8: 2rem;
+$spacing-10: 2.5rem;
+$spacing-12: 3rem;
+$spacing-16: 4rem;
+$spacing-20: 5rem;
+$spacing-24: 6rem;
+
+
+// ========================================
+// 6. SHADOWS
+// Subtle and clean
+// ========================================
+
+$shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+
+$shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+
+$shadow-lg: 0 10px 30px rgba(15, 23, 42, 0.08);
+
+
+// ========================================
+// 7. LAYOUT
+// ========================================
+
+$container-width: 1280px;
+$container-padding: 24px;
+
+$navbar-height: 80px;
+
+$section-spacing: 100px;
+
+
+// ========================================
+// 8. TRANSITIONS
+// ========================================
+
+$transition-fast: 150ms ease;
+$transition-normal: 250ms ease;
+$transition-slow: 400ms ease;
+
+
+// ========================================
+// 9. Z-INDEX
+// ========================================
+
+$z-dropdown: 100;
+$z-sticky: 200;
+$z-navbar: 300;
+$z-overlay: 400;
+$z-modal: 500;
