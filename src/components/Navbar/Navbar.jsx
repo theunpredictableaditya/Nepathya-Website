@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { motion, useReducedMotion } from "motion/react";
 import { GraduationCap } from "lucide-react";
 import "./Navbar.scss";
-import collegeLogo from "../../assets/nepathya-logo.png";
+import collegeLogo from "../../assets/Image/nepathya-logo.png";
 
 //GSAP
 import gsap from "gsap";

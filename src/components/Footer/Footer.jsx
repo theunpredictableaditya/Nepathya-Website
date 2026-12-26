@@ -2,7 +2,10 @@ import nepathyaLogo from '../../assets/Image/Nepathya.png'
 import {  Mail, Phone, MapPin, ExternalLink } from 'lucide-react'
 import { FaFacebookF, FaInstagram, FaLinkedin } from "react-icons/fa";
 import { Link } from 'react-router-dom'
-export const Footer = () => {
+import "./Footer.scss"
+
+
+const Footer = () => {
     return (
         <footer className="footer">
             <div className="footer__container">
@@ -32,11 +35,9 @@ export const Footer = () => {
                         <ul>
                             <li><Link to="/">Home</Link></li>
                             <li><Link to="/about">About Us</Link></li>
-                            <li><Link to="/courses">Courses</Link></li>
-                            <li><Link to="/student-life">Student Life</Link></li>
+                            <li><Link to="/academics">Academics</Link></li>
+                            <li><Link to="/students-life">Student's Life</Link></li>
                             <li><Link to="/career">Career</Link></li>
-                            <li><Link to="/contact">Contact</Link></li>
-                            <li><Link to="/project-hub">Project Hub</Link></li>
                         </ul>
                     </div>
                     <div className="footer__column">
@@ -81,3 +82,5 @@ export const Footer = () => {
         </footer>
     )
 }
+
+export default Footer

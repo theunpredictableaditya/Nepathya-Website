@@ -1,5 +1,7 @@
 @use "../../styles/variables" as *;
 .footer {
+    position: fixed;
+    bottom: 0;
     width: 100%;
     background-color: #0b1836;
     color: #d8e0ef;
