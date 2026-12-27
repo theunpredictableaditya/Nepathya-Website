@@ -4,6 +4,7 @@ import FinalCTA from '../../sections/FinalCTA/FinalCTA'
 import LifeAtNepathya from '../../sections/LifeAtNepathya/LifeAtNepathya'
 import PrincipalMessage from '../../sections/PrincipalMessage/PrincipalMessage'
 import Achievements from '../../sections/Achievements/Achievements'
+import PartneredCompanies from '../../sections/PartneredCompanies/PartneredCompanies'
 
 const Home = () => {
   return (
@@ -12,6 +13,7 @@ const Home = () => {
       <Achievements />
       <PrincipalMessage principalName={"Sanjeev Bhandari"} />
       <LifeAtNepathya />
+      <PartneredCompanies />
       <FinalCTA />
     </div>
   )
