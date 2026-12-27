@@ -141,6 +141,10 @@
     white-space: nowrap;
   }
 
+  @media (width > 48rem) {
+    &__control { display: none; }
+  }
+
   @media (max-width: 48rem) {
     padding-block: $spacing-10;
     &__heading p { font-size: $text-base; }
