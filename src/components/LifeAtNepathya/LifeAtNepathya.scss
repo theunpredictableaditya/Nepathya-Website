@@ -433,3 +433,44 @@
     transform: translateY(-$spacing-1);
   }
 }
+// Fit the desktop composition to the viewport height.
+@media (min-width: 64.01rem) {
+  .life-nepathya {
+    // Reserve space for the navbar, heading, and badge margins.
+    $desktop-height-reserve: calc($navbar-height + $spacing-24 + $spacing-16 + $spacing-12 + $spacing-8 + $spacing-6 + $spacing-4);
+
+    min-height: 100svh;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-block: calc($navbar-height + $spacing-6) $spacing-4;
+
+    &__heading {
+      gap: $spacing-3;
+      margin-bottom: $spacing-4;
+
+      h2 {
+        font-size: clamp($text-4xl, 5vh, $text-5xl);
+      }
+
+      p {
+        font-size: clamp($text-base, 2vh, $text-lg);
+        line-height: 1.5;
+      }
+    }
+
+    &__collage {
+      width: 100%;
+      max-width: calc((100svh - #{$desktop-height-reserve}) * 1.85);
+      margin-inline: auto;
+    }
+  }
+}
+
+// Allow natural scrolling on very short desktop windows.
+@media (min-width: 64.01rem) and (max-height: 36rem) {
+  .life-nepathya__collage {
+    min-width: 30rem;
+  }
+}

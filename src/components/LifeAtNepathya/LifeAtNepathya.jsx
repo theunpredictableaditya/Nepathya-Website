@@ -10,9 +10,9 @@ import {
 import "./LifeAtNepathya.scss"
 
 import tour from "../../assets/LifeAtNepathyaImages/image_1.png"
-import lab from "../../assets/LifeAtNepathyaImages/image_2.png"
-import campus from "../../assets/LifeAtNepathyaImages/image_3.png"
-import seminar from "../../assets/LifeAtNepathyaImages/image_4.png"
+import welcomeProgram from "../../assets/LifeAtNepathyaImages/image_2.png"
+import orientationProgram from "../../assets/LifeAtNepathyaImages/image_3.png"
+import internationalTour from "../../assets/LifeAtNepathyaImages/image_4.png"
 import annual from "../../assets/LifeAtNepathyaImages/image_5.png"
 import sports from "../../assets/LifeAtNepathyaImages/image_6.png"
 
@@ -112,8 +112,8 @@ const LifeAtNepathya = () => {
 
               <figure className="life-photo life-photo--lab">
                 <img
-                  src={lab}
-                  alt="Students collaborating in a practical technology workshop"
+                  src={welcomeProgram}
+                  alt="Students Enjoying On Their Welcome Program"
                   loading="lazy"
                 />
               </figure>
@@ -123,16 +123,16 @@ const LifeAtNepathya = () => {
             <div className="life-column life-column--center">
               <figure className="life-photo life-photo--campus">
                 <img
-                  src={campus}
-                  alt="Students sharing ideas and working together on campus"
+                  src={orientationProgram}
+                  alt="Students Enjoying On Their Orientation Program"
                   loading="lazy"
                 />
               </figure>
 
               <figure className="life-photo life-photo--seminar">
                 <img
-                  src={seminar}
-                  alt="Students attending a college seminar"
+                  src={internationalTour}
+                  alt="Students On A Vacation Of International Tour"
                   loading="lazy"
                 />
               </figure>
