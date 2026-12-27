@@ -1,3 +1,4 @@
+import InteractiveBadge from "../../components/InteractiveBadge/InteractiveBadge"
 import {
   Mountain,
   GraduationCap,
@@ -64,10 +65,7 @@ const LifeAtNepathya = () => {
     >
       <div className="life-nepathya__container">
         <div className="life-nepathya__heading">
-          <div className="life-nepathya__eyebrow">
-            <span className="life-nepathya__dot" />
-            Campus Culture & Community
-          </div>
+          <InteractiveBadge>Campus Culture &amp; Community</InteractiveBadge>
 
           <h2 id="life-title">
             Life At <span>Nepathya</span>

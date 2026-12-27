@@ -1,3 +1,4 @@
+import InteractiveBadge from "../../components/InteractiveBadge/InteractiveBadge"
 import { Link } from "react-router-dom"
 import { motion, useReducedMotion } from "motion/react"
 import {
@@ -51,13 +52,9 @@ const Hero = () => {
           initial="hidden"
           animate="visible"
         >
-          <motion.div
-            className="hero-badge"
-            variants={reveal}
-          >
-            <span className="badge-dot" />
+          <InteractiveBadge variants={reveal}>
             Nepathya College · IT & Innovation
-          </motion.div>
+          </InteractiveBadge>
 
           <motion.h1 variants={reveal}>
             Nepathya For Life.

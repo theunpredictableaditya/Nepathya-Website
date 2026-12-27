@@ -36,6 +36,10 @@
   &__content {
     min-width: 0;
 
+    .principal-message__eyebrow {
+      vertical-align: top;
+    }
+
     h2 {
       margin: $spacing-4 0 $spacing-5;
       font-size: clamp($text-3xl, 3.2vw, $text-4xl);
@@ -50,7 +54,6 @@
     }
   }
 
-  &__eyebrow,
   &__label {
     display: inline-flex;
     align-items: center;
@@ -67,16 +70,6 @@
     }
   }
 
-  &__eyebrow {
-    padding: $spacing-1 $spacing-3;
-    background: $primary-light;
-    color: $primary-dark;
-    font-size: $text-xs;
-    font-weight: $font-weight-semibold;
-    letter-spacing: 0.06em;
-
-    span { background: $secondary; }
-  }
 
   &__body {
     max-width: calc($spacing-24 * 5 + $spacing-12);

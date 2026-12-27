@@ -1,3 +1,4 @@
+import InteractiveBadge from "../../components/InteractiveBadge/InteractiveBadge"
 import React from "react"
 import portrait from "../../assets/PrincipalAsset/PrincipalPortrait.png"
 import signature from "../../assets/PrincipalAsset/PrincipalSignature.png"
@@ -8,10 +9,9 @@ const PrincipalMessage = ({ principalName }) => {
     <section id="principal-message" className="principal-message" aria-labelledby="principal-message-title">
       <div className="principal-message__container">
         <div className="principal-message__content">
-          <div className="principal-message__eyebrow">
-            <span aria-hidden="true" />
+          <InteractiveBadge className="principal-message__eyebrow">
             A Message From Our Principal
-          </div>
+          </InteractiveBadge>
 
           <h2 id="principal-message-title">
             Shaping Minds.

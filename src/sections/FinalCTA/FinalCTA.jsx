@@ -1,3 +1,4 @@
+import InteractiveBadge from "../../components/InteractiveBadge/InteractiveBadge"
 import { Link } from "react-router-dom"
 import { ArrowRight, ArrowUpRight } from "lucide-react"
 import "./FinalCTA.scss"
@@ -21,10 +22,7 @@ const FinalCTA = () => {
     <section className="final-cta" aria-labelledby="final-cta-title">
       <div className="final-cta__content">
 
-        <div className="final-cta__badge">
-          <span className="final-cta__dot" aria-hidden="true" />
-          Admissions & Counseling
-        </div>
+        <InteractiveBadge>Admissions &amp; Counseling</InteractiveBadge>
 
         <h2 id="final-cta-title">
           Your Future Starts
