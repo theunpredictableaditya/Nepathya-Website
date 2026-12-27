@@ -11,7 +11,7 @@ import campusImage from "../../assets/Image/hero-campus.png"
 import labImage from "../../assets/Image/hero-lab.png"
 
 import "./Hero.scss"
-import AnimatedText from "../AnimatedComponents/AnimatedText"
+import AnimatedText from "../../components/AnimatedComponents/AnimatedText"
 
 const Hero = () => {
   const reducedMotion = useReducedMotion()
