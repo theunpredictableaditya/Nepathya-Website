@@ -1,0 +1,281 @@
+@use "../../styles/variables" as *;
+@use "sass:color";
+
+.final-cta {
+  width: 100%;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: $spacing-24 $container-padding;
+
+  font-family: $font-primary;
+  color: $text-primary;
+  text-align: center;
+
+  // Architectural grid background
+  background-color: $primary-light;
+
+  background-image:
+    linear-gradient(
+      to right,
+      color.change($primary, $alpha: 0.15) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color.change($primary, $alpha: 0.15) 1px,
+      transparent 1px
+    );
+
+  background-size: $spacing-12 $spacing-12;
+
+  border-top: 1px solid color.change($primary, $alpha: 0.2);
+  border-bottom: 1px solid color.change($primary, $alpha: 0.2);
+
+  .final-cta__badge{
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    cursor: pointer;
+
+    &::before{
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: #FFEDD5;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 350ms ease;
+        z-index: -1;
+    }
+
+    &:hover::before {
+        transform: scaleX(1);
+    }
+  }
+
+  &__content {
+    width: 100%;
+    // max-width: calc($spacing-24 * 2 + $spacing-16);
+    max-width: 48rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-6;
+  }
+
+  // Institutional badge
+  &__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-2;
+
+    padding: $spacing-1 $spacing-3;
+
+    background: $surface;
+    border: 1px solid color.change($primary, $alpha: 0.3);
+    border-radius: $radius-sm;
+
+    color: $primary-dark;
+    font-size: $text-xs;
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  &__dot {
+    width: $spacing-2;
+    height: $spacing-2;
+    flex-shrink: 0;
+
+    background: $secondary;
+    border-radius: $radius-sm;
+  }
+
+  // Centered headline
+  h2 {
+    margin: 0;
+
+    font-size: clamp($text-3xl, 4vw, $text-5xl);
+    font-weight: $font-weight-extrabold;
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+
+    color: $text-primary;
+
+    span {
+      color: $primary-dark;
+    }
+  }
+
+  // Supporting text
+  p {
+    // max-width: calc($spacing-24 * 2 + $spacing-8);
+    max-width: 40rem;
+    margin: 0;
+
+    font-size: $text-lg;
+    font-weight: $font-weight-regular;
+    line-height: 1.65;
+
+    color: $text-secondary;
+  }
+
+  // CTA button group
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: $spacing-3;
+
+    margin-top: $spacing-2;
+  }
+
+  &__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-3;
+
+    padding: $spacing-4 $spacing-6;
+
+    border-radius: $radius-sm;
+
+    color: $white;
+    text-decoration: none;
+
+    font-size: $text-base;
+    font-weight: $font-weight-semibold;
+    line-height: 1.25;
+
+    transition:
+      background-color $transition-fast,
+      box-shadow $transition-normal;
+
+    perspective: 500px;
+
+    svg {
+      width: $spacing-5;
+      height: $spacing-5;
+      flex-shrink: 0;
+
+      transition: transform $transition-normal;
+    }
+
+    &--admission {
+      background: $secondary;
+
+      &:hover,
+      &:focus-visible {
+        background: $secondary-dark;
+
+        svg {
+          transform: translateX($spacing-1);
+        }
+      }
+    }
+
+    &--contact {
+      background: $primary;
+
+      &:hover,
+      &:focus-visible {
+        background: $primary-dark;
+
+        svg {
+          transform: translate($spacing-1, -$spacing-1);
+        }
+      }
+    }
+
+    &:hover {
+      box-shadow: $shadow-md;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $text-primary;
+      outline-offset: $spacing-1;
+    }
+
+    // Sequential character flip
+    &:hover .flip-char,
+    &:focus-visible .flip-char {
+      transform: rotateX(360deg);
+
+      transition:
+        transform $transition-slow;
+
+      transition-delay: calc(var(--i) * 24ms);
+    }
+  }
+
+  .flip-text {
+    display: inline-flex;
+  }
+
+  .flip-char {
+    display: inline-block;
+
+    transform: rotateX(0deg);
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+
+    transition: transform 0ms;
+  }
+
+  // Tablet
+  @media (max-width: 48rem) {
+    padding: $spacing-16 $container-padding;
+
+    h2 {
+      font-size: $text-4xl;
+    }
+
+    p {
+      font-size: $text-base;
+    }
+  }
+
+  // Mobile
+  @media (max-width: 30rem) {
+    padding: $spacing-12 $spacing-4;
+
+    &__content {
+      gap: $spacing-5;
+    }
+
+    h2 {
+      font-size: $text-3xl;
+    }
+
+    &__actions {
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    &__button {
+      width: 100%;
+      box-sizing: border-box;
+    }
+  }
+
+  // Accessibility
+  @media (prefers-reduced-motion: reduce) {
+    &__button,
+    &__button svg,
+    .flip-char {
+      transition: none;
+    }
+
+    &__button:hover .flip-char,
+    &__button:focus-visible .flip-char {
+      transform: none;
+      transition: none;
+    }
+  }
+}
