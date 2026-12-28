@@ -30,7 +30,7 @@ const Navbar = () => {
       gsap.from(navRef.current, {
         yPercent: -120,
         scale: 0.9,
-        duration: 1,
+        duration: 1.5,
         ease: "power2.inOut",
         delay: 0.5,
       });

@@ -1,0 +1,122 @@
+@use "../../styles/variables" as *;
+
+.side-cta {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  z-index: $z-sticky;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: $spacing-2;
+
+  font-family: $font-primary;
+
+  &__tab {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: $spacing-3;
+    border-radius: $radius-md 0 0 $radius-md;
+
+    color: $white;
+    text-decoration: none;
+
+    transition:
+      box-shadow $transition-normal,
+      background-color $transition-normal;
+
+    &--contact {
+      background: $primary;
+    }
+
+    &--admission {
+      background: $secondary;
+    }
+
+    &:hover,
+    &:focus-visible {
+      box-shadow: $shadow-md;
+
+      .side-cta__label {
+        max-width: $spacing-24;
+        margin-left: $spacing-2;
+        opacity: 1;
+      }
+
+      .side-cta__icon {
+        transform: translateX(-$spacing-1);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid $text-primary;
+      outline-offset: -$spacing-1;
+    }
+  }
+
+  &__icon {
+    width: $spacing-5;
+    height: $spacing-5;
+    flex-shrink: 0;
+
+    stroke-width: 1.75;
+    color: $white;
+
+    transition: transform $transition-normal;
+  }
+
+  &__label {
+    max-width: 0;
+    margin-left: 0;
+    overflow: hidden;
+    opacity: 0;
+
+    color: $white;
+    font-size: $text-sm;
+    font-weight: $font-weight-semibold;
+    white-space: nowrap;
+
+    transition:
+      max-width $transition-normal,
+      margin-left $transition-normal,
+      opacity $transition-normal;
+  }
+
+  // Compact, always-readable tabs for smaller screens.
+  @media (max-width: 48rem) {
+    top: auto;
+    right: 0;
+    bottom: max($spacing-3, env(safe-area-inset-bottom));
+    transform: none;
+
+    gap: $spacing-1;
+
+    &__tab {
+      padding: $spacing-2 $spacing-3;
+    }
+
+    &__label {
+      max-width: $spacing-24;
+      margin-left: $spacing-2;
+      opacity: 1;
+      font-size: $text-xs;
+    }
+
+    &__icon {
+      width: $spacing-4;
+      height: $spacing-4;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &__tab,
+    &__icon,
+    &__label {
+      transition: none;
+    }
+  }
+}
