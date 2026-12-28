@@ -3,8 +3,6 @@ import {  Mail, Phone, MapPin, ExternalLink } from 'lucide-react'
 import { FaFacebookF, FaInstagram, FaLinkedin } from "react-icons/fa";
 import { Link } from 'react-router-dom'
 import "./Footer.scss"
-
-
 const Footer = () => {
     return (
         <footer className="footer">
