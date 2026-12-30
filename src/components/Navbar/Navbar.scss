@@ -192,3 +192,143 @@ nav:has(> .pages) {
     }
   }
 }
+
+/* Mobile navigation */
+nav:has(> .pages) .navbar-menu-toggle {
+  display: none;
+}
+
+.navbar-mobile-overlay {
+  display: none;
+}
+
+@media (max-width: 56.25rem) {
+  nav:has(> .pages) {
+    grid-template-columns: 1fr auto;
+    gap: $spacing-4;
+
+    > .pages,
+    > .cta {
+      display: none;
+    }
+
+    .navbar-menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: $spacing-10;
+      height: $spacing-10;
+      border: 1px solid $border;
+      border-radius: $radius-md;
+      background: $surface;
+      color: $text-primary;
+      cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid $primary;
+        outline-offset: $spacing-1;
+      }
+    }
+  }
+
+  .navbar-mobile-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: $z-overlay;
+    display: block;
+    background: rgba($black, 0.45);
+    font-family: $font-primary;
+  }
+
+  .navbar-mobile-drawer {
+    position: absolute;
+    inset: 0 auto 0 0;
+    box-sizing: border-box;
+    width: min(85vw, 22rem);
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-6;
+    padding: $spacing-6;
+    padding-bottom: max(#{$spacing-6}, env(safe-area-inset-bottom));
+    overflow-y: auto;
+    background: $surface;
+    box-shadow: $shadow-lg;
+  }
+
+  .navbar-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $spacing-3;
+    padding-bottom: $spacing-4;
+    border-bottom: 1px solid $border;
+
+    img {
+      width: min(65%, 10rem);
+      height: $spacing-10;
+      object-fit: contain;
+      object-position: left center;
+    }
+  }
+
+  .navbar-drawer-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: $spacing-10;
+    height: $spacing-10;
+    border: 1px solid $border;
+    border-radius: $radius-md;
+    background: $surface;
+    color: $text-primary;
+    cursor: pointer;
+  }
+
+  .navbar-drawer-pages {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-2;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    a {
+      display: block;
+      padding: $spacing-3 $spacing-4;
+      border-radius: $radius-md;
+      color: $text-primary;
+      font-size: $text-base;
+      font-weight: $font-weight-semibold;
+      text-decoration: none;
+
+      &:hover,
+      &.is-active {
+        background: $primary-light;
+        color: $primary-dark;
+      }
+    }
+  }
+
+  .navbar-drawer-admission {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-2;
+    margin-top: auto;
+    padding: $spacing-3 $spacing-4;
+    border-radius: $radius-sm $radius-xxl;
+    background: $secondary;
+    color: $white;
+    font-weight: $font-weight-bold;
+    text-decoration: none;
+
+    &:hover {
+      background: $secondary-dark;
+    }
+  }
+
+  .navbar-mobile-drawer :focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: $spacing-1;
+  }
+}
