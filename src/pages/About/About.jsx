@@ -136,6 +136,13 @@ const About = () => {
           <p className="About__eyebrow"><span /> About our institution</p>
           <h1 id="about-heading">Empowering Minds,<br />Shaping Tomorrow.</h1>
           <blockquote className="About__quote">
+            <figure className="About__quote-portrait">
+              <img src={shivasir} alt="Shiva Bhattrai, Vice principal" />
+              <figcaption>
+                <strong>Shiva Bhattrai</strong>
+                <span>Vice principal</span>
+              </figcaption>
+            </figure>
             <p>
               "At Nepathya College, education goes beyond textbooks and traditional classroom learning—we believe in nurturing curious minds, developing innovative thinkers, and empowering students to become confident problem-solvers and future leaders. Our learning environment is designed to inspire creativity, encourage critical thinking, and transform ideas into meaningful solutions through practical experiences.”
             </p>
