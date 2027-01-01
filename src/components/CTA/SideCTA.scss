@@ -86,32 +86,9 @@
       opacity $transition-normal;
   }
 
-  // Compact, always-readable tabs for smaller screens.
-  @media (max-width: 48rem) {
-    top: auto;
-    right: 0;
-    bottom: max($spacing-3, env(safe-area-inset-bottom));
-    transform: none;
-
-    gap: $spacing-1;
-
-    &__tab {
-      padding: $spacing-2 $spacing-3;
-    }
-
-    &__label {
-      max-width: $spacing-24;
-      margin-left: $spacing-2;
-      opacity: 1;
-      font-size: $text-xs;
-    }
-
-    &__icon {
-      width: $spacing-4;
-      height: $spacing-4;
-    }
+  @media (orientation: portrait), (max-width: 48rem), (hover: none) {
+    display: none;
   }
-
   @media (prefers-reduced-motion: reduce) {
     &__tab,
     &__icon,
