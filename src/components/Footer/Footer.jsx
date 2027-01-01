@@ -72,8 +72,7 @@ const Footer = () => {
                     <p>&copy; 2026 Nepathya College. All Rights Reserved.</p>
                     <nav aria-label="Footer legal links">
                         <Link to="/maps">Google Maps Location</Link>
-                        <Link to="/privacy">Privacy Policy</Link>
-                        <Link to="/terms">Terms and Conditions</Link>
+                        
                     </nav>
                 </div>
             </div>

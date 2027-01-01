@@ -165,6 +165,10 @@
     box-shadow: $shadow-md;
   }
 
+  &__quote-portrait {
+    display: none;
+  }
+
   &__experience {
     position: absolute;
     top: 1rem;
@@ -696,7 +700,7 @@
     }
 
     &__intro-copy h1 {
-      font-size: clamp(2.35rem, 11vw, 3.5rem);
+      font-size: clamp(2rem, 9.5vw, 3rem);
     }
 
     &__quote {
@@ -705,15 +709,50 @@
       > p {
         font-size: 0.85rem;
       }
+
+      footer {
+        display: none;
+      }
+    }
+
+    &__quote-portrait {
+      display: block;
+      float: right;
+      width: clamp(6rem, 30vw, 8rem);
+      margin: 0 0 0.5rem 0.75rem;
+
+      img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        border: 1px solid #dbe5fb;
+        border-radius: 0.5rem;
+        object-fit: cover;
+        object-position: center 20%;
+        box-shadow: $shadow-md;
+      }
+
+      figcaption {
+        display: flex;
+        flex-direction: column;
+        gap: 0.1rem;
+        margin-top: 0.5rem;
+        text-align: center;
+      }
+
+      strong {
+        font-size: 0.75rem;
+        line-height: 1.25;
+      }
+
+      span {
+        color: $text-secondary;
+        font-size: 0.68rem;
+      }
     }
 
     &__visual {
-      min-height: 275px;
-      padding-left: 0.5rem;
-    }
-
-    &__classroom {
-      height: 260px;
+      display: none;
     }
 
     &__experience {
